@@ -1,0 +1,14 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-security",
+  "name": "email2fa",
+  "license": "MIT with Commons Clause",
+  "category": "security",
+  "description": {
+    "name": "E-posta ile Kod",
+    "tagline": "Girişte e-posta adresine tek kullanımlık kod gönderir.",
+    "long": "Şifre doğru girildikten sonra kullanıcının e-posta adresine tek kullanımlık bir kod gönderir. Kod girilmeden oturum açılmaz.\n\nMüşteriler ve yöneticiler için ayrı ayrı açılabilir."
+  },
+  "logo": { "filename": "logo.png" },
+  "authors": [ { "name": "enderkus", "homepage": "https://github.com/enderkus" } ]
+}
